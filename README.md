@@ -1,1 +1,1 @@
-# app-ads.txt
+facebook.com, 1200913519275358, RESELLER, c3e20eee3f780d68
